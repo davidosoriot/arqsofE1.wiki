@@ -17,5 +17,4 @@ Tienda web desarrollada en Laravel para la venta de productos cárnicos. Los usu
 - [Entregable](Entregable) — logo, modelo verbal, diagrama de clases, diagrama de arquitectura MVC.
 - [Guía de estilo de programación](Guia-de-estilo-de-programacion)
 - [Reglas de programación](Reglas-de-programacion)
-- [Funcionalidades interesantes](Funcionalidades-interesantes)
 - [Pantallazos](Pantallazos)
