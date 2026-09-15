@@ -4,7 +4,7 @@
 
 **Los del Corte**
 
-_(Reemplazar esta línea con la imagen del logo generado en Canva una vez el equipo elija la variante final.)_
+[![alt](url)](https://canva.link/s5g9sika66o7xop)
 
 ## 2. Modelo verbal definitivo
 
