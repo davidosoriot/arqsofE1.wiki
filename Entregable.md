@@ -4,7 +4,7 @@
 
 **Los del Corte**
 
-[![alt](url)](https://canva.link/s5g9sika66o7xop)
+[![Logo](losdelcorte.png)]
 
 ## 2. Modelo verbal definitivo
 
